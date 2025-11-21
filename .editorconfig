@@ -1,0 +1,16 @@
+root = true
+
+[*.{cs,ts,tsx,js,json}]
+indent_style = space
+indent_size = 2
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.cs]
+dotnet_style_require_accessibility_modifiers = always:suggestion
+csharp_prefer_braces = true:suggestion
+csharp_new_line_before_open_brace = all
+
+[*.ts]
+quote_type = single

@@ -1,0 +1,15 @@
+{
+  "name": "code-review-hub",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Alexey Charniauski (@vexwql)",
+  "scripts": {
+    "backend:dev": "dotnet run --project src/Web/Web.csproj --urls http://localhost:8080",
+    "backend:build": "dotnet build src/Web/Web.csproj -c Release",
+    "frontend:dev": "powershell -NoProfile -Command \"cd frontend; npm run dev\"",
+    "frontend:build": "powershell -NoProfile -Command \"cd frontend; npm run build\"",
+    "typecheck": "powershell -NoProfile -Command \"cd frontend; npm run typecheck\"",
+    "docker:up": "docker compose up --build -d",
+    "docker:down": "docker compose down -v"
+  }
+}
